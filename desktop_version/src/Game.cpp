@@ -2957,11 +2957,17 @@ void Game::updatestate(void)
                     newscript = "startlevel_final";
                     setstate(0);
                 }
-                else
+                else if (crewrescued() == 4 || crewrescued() == 6)
                 {
                     setstate(3070);
                     setstatedelay(0);
                 }
+                else
+                {
+					startscript = true;
+					newscript = "bigopenworldskip";
+					setstate(0);
+				}
             }
             break;
 
