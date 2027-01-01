@@ -533,6 +533,10 @@ int main(int argc, char *argv[])
         {
             seed_use_sdl_getticks = true;
         }
+        else if (ARG("-allow-restart"))
+        {
+			game.allowRestart = true;
+		}
 #undef ARG_INNER
 #undef ARG
         else
