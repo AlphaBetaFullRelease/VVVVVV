@@ -2951,23 +2951,17 @@ void Game::updatestate(void)
         case 3056:
             if (graphics.fademode == FADE_FULLY_BLACK)
             {
-                startscript = true;
                 if (crewrescued() == 6)
                 {
+					startscript = true;
                     newscript = "startlevel_final";
+                    setstate(0);
                 }
                 else
                 {
-                    if (nocutscenes)
-                    {
-                        newscript="bigopenworldskip";
-                    }
-                    else
-                    {
-                        newscript = "bigopenworld";
-                    }
+                    setstate(3070);
+                    setstatedelay(0);
                 }
-                setstate(0);
             }
             break;
 
@@ -3015,7 +3009,10 @@ void Game::updatestate(void)
 
 
         case 3070:
-            graphics.fademode = FADE_START_FADEOUT;
+			if (graphics.fademode != FADE_FULLY_BLACK)
+			{
+				graphics.fademode = FADE_START_FADEOUT;
+			}
             incstate();
             break;
         case 3071:

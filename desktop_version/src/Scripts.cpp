@@ -991,6 +991,9 @@ bool scriptclass::load(const std::string& name)
     else if (SDL_strcmp(t, "bigopenworldskip") == 0)
     {
         static const char* lines[] = {
+		"cutscene()",
+		"untilbars()",
+		
         "missing(purple)",
         "gotoroom(4,10)",
         "gotoposition(100,177,0)",
@@ -2885,10 +2888,54 @@ bool scriptclass::load(const std::string& name)
         "position(player,above)",
         "speak_active",
 
+		"iflast(1,int2intro_purple)",
         "iflast(2,int2intro_yellow)",
         "iflast(3,int2intro_red)",
         "iflast(4,int2intro_green)",
         "iflast(5,int2intro_blue)",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "int2intro_purple") == 0)
+    {
+        static const char* lines[] = {
+        "squeak(cry)",
+        "text(player,0,0,1)",
+        "Violet? Where are you?",
+        "position(player,above)",
+        "speak_active",
+        "endtext",
+        "delay(15)",
+
+        "flash(5)",
+        "shake(20)",
+        "playef(10)",
+        "delay(15)",
+
+        "changedir(player,0)",
+
+        "createcrewman(150,-20,purple,1,17,1)",
+
+        "squeak(cry)",
+        "text(purple,170,50,1)",
+        "AAAAAA!",
+        "speak_active",
+        "endtext",
+
+        "delay(15)",
+
+        "squeak(player)",
+        "changemood(player,0)",
+        "text(player,0,0,1)",
+        "Hang on! I'll save you!",
+        "position(player,above)",
+        "speak_active",
+
+        "endtext",
+        "telesave()",
+
+        "endcutscene()",
+        "untilbars()",
         };
         filllines(lines);
     }
