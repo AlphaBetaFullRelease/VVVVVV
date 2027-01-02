@@ -1997,7 +1997,7 @@ const short* finalclass::loadlevel(int rx, int ry)
         //obj.createentity(164, 96, 10, 1, 56410);  // (savepoint)
 
         warpy = true;
-        roomname = "Now Take My Lead";
+        roomname = "T'es woke toi";
         result = contents;
         break;
     }
@@ -2045,7 +2045,7 @@ const short* finalclass::loadlevel(int rx, int ry)
             obj.createblock(1, 280, 0, 32, 240, 12); //scene 2
         }
 
-        roomname = "What Are You Waiting For?";
+        roomname = "Toi t'es un woke left";
         warpy = true;
         result = contents;
         break;
@@ -2096,7 +2096,7 @@ const short* finalclass::loadlevel(int rx, int ry)
         obj.createentity(232, 120, 1, 0, 3);  // Enemy
 
         warpy = true;
-        roomname = "Don't Get Ahead of Yourself!";
+        roomname = "T'supporte les trans pis les pronoms toi";
         result = contents;
         break;
     }
@@ -2145,7 +2145,7 @@ const short* finalclass::loadlevel(int rx, int ry)
         }
 
 
-        roomname = "Very Good";
+        roomname = "Veux-tu savoir mes pronoms?";
         warpy = true;
         result = contents;
         break;
@@ -2190,7 +2190,7 @@ const short* finalclass::loadlevel(int rx, int ry)
         obj.createentity(104, 152, 1, 0, 3);  // Enemy
         obj.createentity(200, 152, 1, 0, 3);  // Enemy
 
-        roomname = "Must I Do Everything For You?";
+        roomname = "Mes pronoms: Qué / Bec";
         warpy = true;
 
         result = contents;
@@ -2240,7 +2240,7 @@ const short* finalclass::loadlevel(int rx, int ry)
             obj.createblock(1, 200, 0, 32, 240, 43); //scene 3
         }
 
-        roomname = "Now Stay Close To Me...";
+        roomname = "Fran / çais";
         warpy = true;
         result = contents;
         break;
@@ -2284,7 +2284,7 @@ const short* finalclass::loadlevel(int rx, int ry)
 
         obj.createentity(144, 64, 2, 0, 2, 144, 64, 176, 216);  // Platform, bounded
 
-        roomname = "...But Not Too Close";
+        roomname = "Bar / be / cue";
         warpy = true;
         result = contents;
         break;
@@ -2327,7 +2327,7 @@ const short* finalclass::loadlevel(int rx, int ry)
         };
 
         warpy = true;
-        roomname = "Don't Be Afraid";
+        roomname = "Go / Habs / Go";
         result = contents;
         break;
     }
@@ -2374,7 +2374,7 @@ const short* finalclass::loadlevel(int rx, int ry)
             obj.createblock(1, 200, 0, 32, 240, 44); //scene 3
         }
         warpy = true;
-        roomname = "Do as I Say...";
+        roomname = "Bleu pis rose";
         result = contents;
         break;
     }
@@ -2419,7 +2419,7 @@ const short* finalclass::loadlevel(int rx, int ry)
         obj.createentity(136, 136, 2, 0, 4, 88, 128, 216, 208);  // Platform, bounded
         obj.createentity(184, 200, 2, 1, 4, 88, 128, 216, 208);  // Platform, bounded
 
-        roomname = "...Not as I Do";
+        roomname = "Toi c'est quoi tes pronoms hein?";
         warpy = true;
         result = contents;
         break;
@@ -2467,7 +2467,7 @@ const short* finalclass::loadlevel(int rx, int ry)
             obj.createblock(1, 80, 0, 32, 240, 45); //scene 3
         }
         warpy = true;
-        roomname = "Mind Your Head";
+        roomname = "Vas-y. Dis-moi tes pronoms";
         result = contents;
         break;
     }
@@ -2516,7 +2516,7 @@ const short* finalclass::loadlevel(int rx, int ry)
         obj.createentity(208, 200, 2, 1, 6, 48, 48, 272, 208);  // Platform, bounded
         obj.createentity(240, 200, 2, 1, 6, 48, 48, 272, 208);  // Platform, bounded
 
-        roomname = "Do Try To Keep Up";
+        roomname = "Joe / Bi / Den?";
         warpy = true;
         result = contents;
         break;
@@ -2560,7 +2560,7 @@ const short* finalclass::loadlevel(int rx, int ry)
 
         obj.createentity(72, 72, 10, 1, 56530);  // (savepoint)
 
-        roomname = "You're Falling Behind";
+        roomname = "Ru / Paul?";
         warpy = true;
         result = contents;
         break;
@@ -2609,7 +2609,7 @@ const short* finalclass::loadlevel(int rx, int ry)
             obj.createblock(1, 104, 0, 32, 240, 46); //scene 3
         }
 
-        roomname = "Class Dismissed!";
+        roomname = "J'vas prier pour toi";
         warpy = true;
         result = contents;
         break;
