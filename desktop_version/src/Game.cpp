@@ -951,6 +951,9 @@ static void im1_instructions_textbox1(textboxclass* THIS)
     const char* crewmate;
     switch (game.lastsaved)
     {
+	case 1:
+		crewmate = "Violet";
+		break;
     case 2:
         crewmate = "Vitellary";
         break;
@@ -988,6 +991,9 @@ static void im1_instructions_textbox2(textboxclass* THIS)
     const char* crewmate;
     switch (game.lastsaved)
     {
+	case 1:
+		crewmate = "Violet";
+		break;
     case 2:
         crewmate = "Vitellary";
         break;
@@ -1029,6 +1035,7 @@ static void im1_instructions_textbox3(textboxclass* THIS)
     case 4:
         english = "You can't continue to the next room until he is safely across.";
         break;
+    case 1:
     case 5:
         english = "You can't continue to the next room until she is safely across.";
         break;
@@ -1654,6 +1661,10 @@ void Game::updatestate(void)
             {
                 obj.flags[60] = true;
                 startscript = true;
+                if (lastsaved == 1)
+                {
+					newscript = "int1purple_2";
+				}
                 if (lastsaved == 2)
                 {
                     newscript = "int1yellow_2";
@@ -1681,6 +1692,10 @@ void Game::updatestate(void)
             {
                 obj.flags[62] = true;
                 startscript = true;
+                if (lastsaved == 1)
+                {
+					newscript = "int1purple_3";
+				}
                 if (lastsaved == 2)
                 {
                     newscript = "int1yellow_3";
@@ -1708,6 +1723,10 @@ void Game::updatestate(void)
             {
                 obj.flags[63] = true;
                 startscript = true;
+                if (lastsaved == 1)
+                {
+					newscript = "int1purple_4";
+				}
                 if (lastsaved == 2)
                 {
                     newscript = "int1yellow_4";
@@ -1735,6 +1754,10 @@ void Game::updatestate(void)
             {
                 obj.flags[64] = true;
                 startscript = true;
+                if (lastsaved == 1)
+                {
+					newscript = "int1purple_5";
+				}
                 if (lastsaved == 2)
                 {
                     newscript = "int1yellow_5";
@@ -1762,6 +1785,10 @@ void Game::updatestate(void)
             {
                 obj.flags[65] = true;
                 startscript = true;
+                if (lastsaved == 1)
+                {
+					newscript = "int1purple_6";
+				}
                 if (lastsaved == 2)
                 {
                     newscript = "int1yellow_6";
@@ -1789,6 +1816,10 @@ void Game::updatestate(void)
             {
                 obj.flags[66] = true;
                 startscript = true;
+                if (lastsaved == 1)
+                {
+					newscript = "int1purple_7";
+				}
                 if (lastsaved == 2)
                 {
                     newscript = "int1yellow_7";
@@ -1902,6 +1933,18 @@ void Game::updatestate(void)
             graphics.textboxtimer(60);
             setstate(50);
             setstatedelay(100);
+            break;
+            
+        case 60:
+            //Generic "run script"
+            if (companion == 0)
+            {
+                startscript = true;
+                newscript="int2_purple";
+                setstate(0);
+            }
+            obj.removetrigger(60);
+            setstate(0);
             break;
 
 
@@ -2957,7 +3000,7 @@ void Game::updatestate(void)
                     newscript = "startlevel_final";
                     setstate(0);
                 }
-                else if (crewrescued() == 4 || crewrescued() == 6)
+                else if (crewrescued() == 4 || crewrescued() == 5)
                 {
                     setstate(3070);
                     setstatedelay(0);

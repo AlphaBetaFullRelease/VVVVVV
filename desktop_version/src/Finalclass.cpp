@@ -1876,7 +1876,12 @@ const short* finalclass::loadlevel(int rx, int ry)
 
         if(game.companion==0)   //also need to check if he's rescued in a previous game
         {
-            if (game.lastsaved == 2)
+			if (game.lastsaved == 1)
+			{
+				obj.createentity(112, 169, 18, 20, 0, 17, 1);
+				obj.createblock(1, 22 * 8, 16 * 8, 32, 240, 60);
+			}
+            else if (game.lastsaved == 2)
             {
                 obj.createentity(112, 169, 18, 14, 0, 17, 1);
                 obj.createblock(1, 22 * 8, 16*8, 32, 240, 37);

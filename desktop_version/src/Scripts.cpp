@@ -1558,6 +1558,7 @@ bool scriptclass::load(const std::string& name)
 
         "befadein()",
 
+		"iflast(1,int1purple_1)",
         "iflast(2,int1yellow_1)",
         "iflast(3,int1red_1)",
         "iflast(4,int1green_1)",
@@ -1565,24 +1566,24 @@ bool scriptclass::load(const std::string& name)
         };
         filllines(lines);
     }
-    else if (SDL_strcmp(t, "int1blue_1") == 0)
+    else if (SDL_strcmp(t, "int1purple_1") == 0)
     {
         static const char* lines[] = {
         "delay(45)",
 
         "squeak(cry)",
         "textcase(1)",
-        "text(blue,0,0,1)",
+        "text(purple,0,0,1)",
         "Waaaa!",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
-        "face(player,blue)",
-        "face(blue,player)",
+        "face(player,purple)",
+        "face(purple,player)",
 
-        "squeak(blue)",
-        "text(blue,0,0,1)",
+        "squeak(purple)",
+        "text(purple,0,0,1)",
         "Captain! Are you ok?",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
         "squeak(player)",
@@ -1600,9 +1601,9 @@ bool scriptclass::load(const std::string& name)
 
         "squeak(cry)",
         "textcase(2)",
-        "text(blue,0,0,1)",
+        "text(purple,0,0,1)",
         "Waaaa!",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
         "squeak(player)",
@@ -1621,7 +1622,7 @@ bool scriptclass::load(const std::string& name)
         };
         filllines(lines);
     }
-    else if (SDL_strcmp(t, "int1blue_2") == 0)
+    else if (SDL_strcmp(t, "int1purple_2") == 0)
     {
         static const char* lines[] = {
         "cutscene()",
@@ -1634,9 +1635,9 @@ bool scriptclass::load(const std::string& name)
         "speak_active",
 
         "squeak(cry)",
-        "text(blue,0,0,1)",
+        "text(purple,0,0,1)",
         "Promise you won't leave without me!",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
         "squeak(player)",
@@ -1653,13 +1654,13 @@ bool scriptclass::load(const std::string& name)
         };
         filllines(lines);
     }
-    else if (SDL_strcmp(t, "int1blue_3") == 0)
+    else if (SDL_strcmp(t, "int1purple_3") == 0)
     {
         static const char* lines[] = {
         "cutscene()",
         "untilbars()",
-        "face(player,blue)",
-        "face(blue,player)",
+        "face(player,purple)",
+        "face(purple,player)",
 
         "squeak(player)",
         "text(player,0,0,1)",
@@ -1668,16 +1669,16 @@ bool scriptclass::load(const std::string& name)
         "speak_active",
 
         "squeak(cry)",
-        "text(blue,0,0,1)",
+        "text(purple,0,0,1)",
         "I wanna go home!",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
-        "squeak(blue)",
-        "text(blue,0,0,2)",
+        "squeak(purple)",
+        "text(purple,0,0,2)",
         "Where are we? How did",
         "we even get here?",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
         "squeak(player)",
@@ -1703,10 +1704,10 @@ bool scriptclass::load(const std::string& name)
         "position(player,below)",
         "speak_active",
 
-        "squeak(blue)",
-        "text(blue,0,0,1)",
+        "squeak(purple)",
+        "text(purple,0,0,1)",
         "Sniff...",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
         "endtext",
 
@@ -1715,36 +1716,36 @@ bool scriptclass::load(const std::string& name)
         };
         filllines(lines);
     }
-    else if (SDL_strcmp(t, "int1blue_4") == 0)
+    else if (SDL_strcmp(t, "int1purple_4") == 0)
     {
         static const char* lines[] = {
         "cutscene()",
         "untilbars()",
-        "face(player,blue)",
-        "face(blue,player)",
+        "face(player,purple)",
+        "face(purple,player)",
 
         "squeak(cry)",
-        "text(blue,0,0,1)",
+        "text(purple,0,0,1)",
         "Captain! Captain! Wait for me!",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
-        "squeak(blue)",
-        "text(blue,0,0,2)",
+        "squeak(purple)",
+        "text(purple,0,0,2)",
         "Please don't leave me behind!",
         "I don't mean to be a burden!",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
         "squeak(cry)",
-        "text(blue,0,0,1)",
+        "text(purple,0,0,1)",
         "I'm scared!",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
         "squeak(player)",
         "text(player,0,0,2)",
-        "Oh... don't worry Victoria,",
+        "Oh... don't worry Violet,",
         "I'll look after you!",
         "position(player,above)",
         "speak_active",
@@ -1756,19 +1757,19 @@ bool scriptclass::load(const std::string& name)
         };
         filllines(lines);
     }
-    else if (SDL_strcmp(t, "int1blue_5") == 0)
+    else if (SDL_strcmp(t, "int1purple_5") == 0)
     {
         static const char* lines[] = {
         "cutscene()",
         "untilbars()",
-        "face(player,blue)",
-        "face(blue,player)",
+        "face(player,purple)",
+        "face(purple,player)",
 
         "squeak(cry)",
-        "text(blue,0,0,2)",
+        "text(purple,0,0,2)",
         "We're never going to get",
         "out of here, are we?",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
         "squeak(cry)",
@@ -1793,18 +1794,18 @@ bool scriptclass::load(const std::string& name)
         };
         filllines(lines);
     }
-    else if (SDL_strcmp(t, "int1blue_6") == 0)
+    else if (SDL_strcmp(t, "int1purple_6") == 0)
     {
         static const char* lines[] = {
         "cutscene()",
         "untilbars()",
-        "face(player,blue)",
-        "face(blue,player)",
+        "face(player,purple)",
+        "face(purple,player)",
 
         "squeak(cry)",
-        "text(blue,0,0,1)",
+        "text(purple,0,0,1)",
         "We're going to be lost forever!",
-        "position(blue,above)",
+        "position(purple,above)",
         "speak_active",
 
         "squeak(player)",
@@ -1831,9 +1832,369 @@ bool scriptclass::load(const std::string& name)
         "speak_active",
 
         "squeak(cry)",
-        "text(blue,0,0,1)",
+        "text(purple,0,0,1)",
         "I hope you're right, captain...",
+        "position(purple,above)",
+        "speak_active",
+
+        "endtext",
+
+        "endcutscene()",
+        "untilbars()",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "int1purple_7") == 0)
+    {
+        static const char* lines[] = {
+        "cutscene()",
+        "untilbars()",
+        "face(player,purple)",
+        "face(purple,player)",
+
+        "squeak(purple)",
+        "text(purple,0,0,2",
+        "Captain! You were right!",
+        "It's a teleporter!",
+        "position(purple,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "changemood(player,0)",
+        "text(player,0,0,3)",
+        "Phew! You had me worried for a",
+        "while there... I thought we",
+        "were never going to find one.",
+        "position(player,above)",
+        "speak_active",
+
+
+        "squeak(cry)",
+        "changemood(purple,1)",
+        "text(purple,0,0,1",
+        "What? Really?",
+        "position(purple,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,2)",
+        "Anyway, let's go",
+        "back to the ship.",
+        "position(player,above)",
+        "speak_active",
+
+        "changemood(purple,0)",
+        "endtext",
+
+        "endcutscene()",
+        "untilbars()",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "int1blue_1") == 0)
+    {
+        static const char* lines[] = {
+        "delay(45)",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "Huh? This isn't the ship...",
         "position(blue,above)",
+        "speak_active",
+        "face(player,blue)",
+        "face(blue,player)",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "Captain! What's going on?",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(cry)",
+        "changemood(player,1",
+        "text(player,0,0,1)",
+        "I... I don't know!",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Where are we?",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(blue)",
+        "text(blue,0,0,3)",
+        "Uh oh, this isn't good...",
+        "Something must have gone",
+        "wrong with the teleporter!",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "changemood(player,0",
+        "text(player,0,0,1)",
+        "Ok... no need to panic!",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "changemood(player,0",
+        "text(player,0,0,1)",
+        "Let's look for another teleporter!",
+        "There's bound to be one around",
+        "here somewhere!",
+        "position(player,above)",
+        "speak_active",
+
+        "endtext",
+
+        "telesave()",
+        "endcutscene()",
+        "untilbars()",
+        "gamestate(14)",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "int1blue_2") == 0)
+    {
+        static const char* lines[] = {
+        "cutscene()",
+        "untilbars()",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Let's go this way!",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "After you, Captain!",
+        "position(blue,above)",
+        "speak_active",
+
+        "endtext",
+
+        "endcutscene()",
+        "untilbars()",
+        "gamestate(11)",
+        };
+        filllines(lines);
+
+    }
+    else if (SDL_strcmp(t, "int1blue_3") == 0)
+    {
+        static const char* lines[] = {
+        "cutscene()",
+        "untilbars()",
+        "face(player,blue)",
+        "face(blue,player)",
+
+        "squeak(blue)",
+        "text(blue,0,0,2)",
+        "So Violet's back on the",
+        "ship? She's really ok?",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,2)",
+        "She's fine! She helped",
+        "me find my way back!",
+        "position(player,below)",
+        "speak_active",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "Oh, phew! I was worried about her.",
+        "position(blue,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(45)",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "Captain, I have a secret...",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(cry)",
+        "changemood(blue,1)",
+        "text(blue,0,0,1)",
+        "I really like Violet!",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Is that so?",
+        "position(player,below)",
+        "speak_active",
+
+        "squeak(blue)",
+        "changemood(blue,0)",
+        "text(blue,0,0,2)",
+        "Please promise you",
+        "won't tell her!",
+        "position(blue,above)",
+        "speak_active",
+        "endtext",
+
+        "endcutscene()",
+        "untilbars()",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "int1blue_4") == 0)
+    {
+        static const char* lines[] = {
+        "cutscene()",
+        "untilbars()",
+        "face(player,blue)",
+        "face(blue,player)",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "Hey again!",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Hey!",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Are you doing ok?",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(blue)",
+        "text(blue,0,0,3)",
+        "I think so! I really",
+        "hope we can find a way",
+        "back to the ship...",
+        "position(blue,above)",
+        "speak_active",
+
+        "endtext",
+
+        "endcutscene()",
+        "untilbars()",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "int1blue_5") == 0)
+    {
+        static const char* lines[] = {
+        "cutscene()",
+        "untilbars()",
+        "face(player,blue)",
+        "face(blue,player)",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "So, about Violet...",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Um, yeah?",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "Do you have any advice?",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Oh!",
+        "position(player,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(45)",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Hmm...",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Um... you should... be yourself!",
+        "position(player,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(15)",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "Oh.",
+        "position(blue,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(75)",
+
+        "squeak(blue)",
+        "text(blue,0,0,1)",
+        "Thanks Captain!",
+        "position(blue,above)",
+        "speak_active",
+        "endtext",
+
+        "endcutscene()",
+        "untilbars()",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "int1blue_6") == 0)
+    {
+        static const char* lines[] = {
+        "cutscene()",
+        "untilbars()",
+        "face(player,blue)",
+        "face(blue,player)",
+
+        "squeak(player)",
+        "text(player,0,0,2)",
+        "So, do you think you'll",
+        "be able to fix the ship?",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(blue)",
+        "text(blue,0,0,2)",
+        "Depends on how bad it ",
+        "is... I think so, though!",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(blue)",
+        "text(blue,0,0,5)",
+        "It's not very hard, really. The",
+        "basic dimensional warping engine",
+        "design is pretty simple, and if we",
+        "can get that working we shouldn't",
+        "have any trouble getting home.",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Oh! Good!",
+        "position(player,above)",
         "speak_active",
 
         "endtext",
@@ -1852,37 +2213,24 @@ bool scriptclass::load(const std::string& name)
         "face(blue,player)",
 
         "squeak(blue)",
-        "text(blue,0,0,2",
-        "Captain! You were right!",
-        "It's a teleporter!",
+        "text(blue,0,0,1)",
+        "Finally! A teleporter!",
+        "position(blue,above)",
+        "speak_active",
+
+        "squeak(blue)",
+        "text(blue,0,0,2)",
+        "I was getting worried",
+        "we wouldn't find one...",
         "position(blue,above)",
         "speak_active",
 
         "squeak(player)",
-        "changemood(player,0)",
-        "text(player,0,0,3)",
-        "Phew! You had me worried for a",
-        "while there... I thought we",
-        "were never going to find one.",
+        "text(player,0,0,1)",
+        "Let's head back to the ship!",
         "position(player,above)",
         "speak_active",
 
-
-        "squeak(cry)",
-        "changemood(blue,1)",
-        "text(blue,0,0,1",
-        "What? Really?",
-        "position(blue,above)",
-        "speak_active",
-
-        "squeak(player)",
-        "text(player,0,0,2)",
-        "Anyway, let's go",
-        "back to the ship.",
-        "position(player,above)",
-        "speak_active",
-
-        "changemood(blue,0)",
         "endtext",
 
         "endcutscene()",
@@ -2240,42 +2588,56 @@ bool scriptclass::load(const std::string& name)
     else if (SDL_strcmp(t, "int1red_1") == 0)
     {
         static const char* lines[] = {
-        "cutscene()",
-        "untilbars()",
+        "delay(45)",
 
         "squeak(red)",
         "text(red,0,0,1)",
-        "Wow! Where are we?",
+        "Huh? This isn't the ship...",
+        "position(red,above)",
+        "speak_active",
+        "face(player,red)",
+        "face(red,player)",
+
+        "squeak(red)",
+        "text(red,0,0,1)",
+        "Captain! What's going on?",
         "position(red,above)",
         "speak_active",
 
         "squeak(cry)",
-        "changemood(player,1)",
-        "text(player,0,0,3)",
-        "This... isn't right...",
-        "Something must have gone",
-        "wrong with the teleporter!",
+        "changemood(player,1",
+        "text(player,0,0,1)",
+        "I... I don't know!",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Where are we?",
         "position(player,above)",
         "speak_active",
 
         "squeak(red)",
         "text(red,0,0,3)",
-        "Oh well... We can work",
-        "it out when we get",
-        "back to the ship!",
-        "position(red,above)",
-        "speak_active",
-
-        "squeak(red)",
-        "text(red,0,0,1)",
-        "Let's go exploring!",
+        "Uh oh, this isn't good...",
+        "Something must have gone",
+        "wrong with the teleporter!",
         "position(red,above)",
         "speak_active",
 
         "squeak(player)",
-        "changemood(player,0)",
+        "changemood(player,0",
         "text(player,0,0,1)",
-        "Ok then!",
+        "Ok... no need to panic!",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "changemood(player,0",
+        "text(player,0,0,1)",
+        "Let's look for another teleporter!",
+        "There's bound to be one around",
+        "here somewhere!",
         "position(player,above)",
         "speak_active",
 
@@ -2293,20 +2655,19 @@ bool scriptclass::load(const std::string& name)
         static const char* lines[] = {
         "cutscene()",
         "untilbars()",
-        "face(player,red)",
-        "face(red,player)",
 
         "squeak(player)",
         "text(player,0,0,1)",
-        "Follow me!",
+        "Let's go this way!",
         "position(player,above)",
         "speak_active",
 
         "squeak(red)",
         "text(red,0,0,1)",
-        "Aye aye, Captain!",
+        "After you, Captain!",
         "position(red,above)",
         "speak_active",
+
         "endtext",
 
         "endcutscene()",
@@ -2314,6 +2675,7 @@ bool scriptclass::load(const std::string& name)
         "gamestate(11)",
         };
         filllines(lines);
+
     }
     else if (SDL_strcmp(t, "int1red_3") == 0)
     {
@@ -2325,39 +2687,53 @@ bool scriptclass::load(const std::string& name)
 
         "squeak(red)",
         "text(red,0,0,2)",
-        "Hey Viridian... how did",
-        "the crash happen, exactly?",
+        "So Violet's back on the",
+        "ship? She's really ok?",
         "position(red,above)",
         "speak_active",
 
         "squeak(player)",
         "text(player,0,0,2)",
-        "Oh, I don't really know -",
-        "some sort of interference...",
-        "position(player,below)",
-        "speak_active",
-
-        "squeak(player)",
-        "text(player,0,0,2)",
-        "...or something sciencey like",
-        "that. It's not really my area.",
+        "She's fine! She helped",
+        "me find my way back!",
         "position(player,below)",
         "speak_active",
 
         "squeak(red)",
-        "text(red,0,0,3)",
-        "Ah! Well, do you think",
-        "we'll be able to fix",
-        "the ship and go home?",
+        "text(red,0,0,1)",
+        "Oh, phew! I was worried about her.",
+        "position(red,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(45)",
+
+        "squeak(red)",
+        "text(red,0,0,1)",
+        "Captain, I have a secret...",
+        "position(red,above)",
+        "speak_active",
+
+        "squeak(cry)",
+        "changemood(red,1)",
+        "text(red,0,0,1)",
+        "I really like Violet!",
         "position(red,above)",
         "speak_active",
 
         "squeak(player)",
         "text(player,0,0,1)",
-        "Of course! Everything will be ok!",
+        "Is that so?",
         "position(player,below)",
         "speak_active",
 
+        "squeak(red)",
+        "changemood(red,0)",
+        "text(red,0,0,2)",
+        "Please promise you",
+        "won't tell her!",
+        "position(red,above)",
+        "speak_active",
         "endtext",
 
         "endcutscene()",
@@ -2375,22 +2751,27 @@ bool scriptclass::load(const std::string& name)
 
         "squeak(red)",
         "text(red,0,0,1)",
-        "Hi again! You doing ok?",
+        "Hey again!",
         "position(red,above)",
         "speak_active",
 
         "squeak(player)",
-        "text(player,0,0,2)",
-        "I think so! But I really want",
-        "to get back to the ship...",
+        "text(player,0,0,1)",
+        "Hey!",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Are you doing ok?",
         "position(player,above)",
         "speak_active",
 
         "squeak(red)",
         "text(red,0,0,3)",
-        "We'll be ok! If we can find",
-        "a teleporter somewhere we",
-        "should be able to get back!",
+        "I think so! I really",
+        "hope we can find a way",
+        "back to the ship...",
         "position(red,above)",
         "speak_active",
 
@@ -2411,20 +2792,59 @@ bool scriptclass::load(const std::string& name)
 
         "squeak(red)",
         "text(red,0,0,1)",
-        "Are we there yet?",
+        "So, about Violet...",
         "position(red,above)",
         "speak_active",
 
         "squeak(player)",
         "text(player,0,0,1)",
-        "We're getting closer, I think...",
+        "Um, yeah?",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(red)",
+        "text(red,0,0,1)",
+        "Do you have any advice?",
+        "position(red,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Oh!",
+        "position(player,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(45)",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Hmm...",
         "position(player,above)",
         "speak_active",
 
         "squeak(player)",
         "text(player,0,0,1)",
-        "I hope...",
+        "Um... you should... be yourself!",
         "position(player,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(15)",
+
+        "squeak(red)",
+        "text(red,0,0,1)",
+        "Oh.",
+        "position(red,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(75)",
+
+        "squeak(red)",
+        "text(red,0,0,1)",
+        "Thanks Captain!",
+        "position(red,above)",
         "speak_active",
         "endtext",
 
@@ -2442,24 +2862,33 @@ bool scriptclass::load(const std::string& name)
         "face(red,player)",
 
         "squeak(player)",
-        "text(player,0,0,1)",
-        "I wonder where we are, anyway?",
-        "position(player,above)",
-        "speak_active",
-
-        "squeak(player)",
-        "text(player,0,0,3)",
-        "This seems different from",
-        "that dimension we crashed",
-        "in, somehow...",
+        "text(player,0,0,2)",
+        "So, do you think you'll",
+        "be able to fix the ship?",
         "position(player,above)",
         "speak_active",
 
         "squeak(red)",
         "text(red,0,0,2)",
-        "I dunno... But we must be",
-        "close to a teleporter by now...",
+        "Depends on how bad it ",
+        "is... I think so, though!",
         "position(red,above)",
+        "speak_active",
+
+        "squeak(red)",
+        "text(red,0,0,5)",
+        "It's not very hard, really. The",
+        "basic dimensional warping engine",
+        "design is pretty simple, and if we",
+        "can get that working we shouldn't",
+        "have any trouble getting home.",
+        "position(red,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Oh! Good!",
+        "position(player,above)",
         "speak_active",
 
         "endtext",
@@ -2477,17 +2906,23 @@ bool scriptclass::load(const std::string& name)
         "face(player,red)",
         "face(red,player)",
 
-        "squeak(player)",
-        "text(player,0,0,1)",
-        "We're there!",
-        "position(player,above)",
+        "squeak(red)",
+        "text(red,0,0,1)",
+        "Finally! A teleporter!",
+        "position(red,above)",
         "speak_active",
 
         "squeak(red)",
         "text(red,0,0,2)",
-        "See? I told you! Let's",
-        "get back to the ship!",
+        "I was getting worried",
+        "we wouldn't find one...",
         "position(red,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Let's head back to the ship!",
+        "position(player,above)",
         "speak_active",
 
         "endtext",
@@ -2500,50 +2935,56 @@ bool scriptclass::load(const std::string& name)
     else if (SDL_strcmp(t, "int1yellow_1") == 0)
     {
         static const char* lines[] = {
-        "cutscene()",
-        "untilbars()",
+        "delay(45)",
 
         "squeak(yellow)",
         "text(yellow,0,0,1)",
-        "Oooh! This is interesting...",
+        "Huh? This isn't the ship...",
         "position(yellow,above)",
         "speak_active",
+        "face(player,yellow)",
+        "face(yellow,player)",
 
         "squeak(yellow)",
-        "text(yellow,0,0,2)",
-        "Captain! Have you",
-        "been here before?",
+        "text(yellow,0,0,1)",
+        "Captain! What's going on?",
         "position(yellow,above)",
         "speak_active",
 
         "squeak(cry)",
-        "changemood(player,1)",
+        "changemood(player,1",
         "text(player,0,0,1)",
-        "What? Where are we?",
+        "I... I don't know!",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Where are we?",
         "position(player,above)",
         "speak_active",
 
         "squeak(yellow)",
         "text(yellow,0,0,3)",
-        "I suspect something deflected",
-        "our teleporter transmission!",
-        "This is somewhere new...",
+        "Uh oh, this isn't good...",
+        "Something must have gone",
+        "wrong with the teleporter!",
         "position(yellow,above)",
         "speak_active",
 
-        "squeak(cry)",
-        "changemood(player,1)",
+        "squeak(player)",
+        "changemood(player,0",
         "text(player,0,0,1)",
-        "Oh no!",
+        "Ok... no need to panic!",
         "position(player,above)",
         "speak_active",
 
         "squeak(player)",
-        "changemood(player,0)",
-        "text(player,0,0,3)",
-        "We should try to find a",
-        "teleporter and get back",
-        "to the ship...",
+        "changemood(player,0",
+        "text(player,0,0,1)",
+        "Let's look for another teleporter!",
+        "There's bound to be one around",
+        "here somewhere!",
         "position(player,above)",
         "speak_active",
 
@@ -2561,20 +3002,19 @@ bool scriptclass::load(const std::string& name)
         static const char* lines[] = {
         "cutscene()",
         "untilbars()",
-        "face(player,yellow)",
-        "face(yellow,player)",
 
         "squeak(player)",
         "text(player,0,0,1)",
-        "Follow me!",
+        "Let's go this way!",
         "position(player,above)",
         "speak_active",
 
         "squeak(yellow)",
         "text(yellow,0,0,1)",
-        "Right behind you, Captain!",
+        "After you, Captain!",
         "position(yellow,above)",
         "speak_active",
+
         "endtext",
 
         "endcutscene()",
@@ -2582,6 +3022,7 @@ bool scriptclass::load(const std::string& name)
         "gamestate(11)",
         };
         filllines(lines);
+
     }
     else if (SDL_strcmp(t, "int1yellow_3") == 0)
     {
@@ -2591,44 +3032,55 @@ bool scriptclass::load(const std::string& name)
         "face(player,yellow)",
         "face(yellow,player)",
 
+        "squeak(yellow)",
+        "text(yellow,0,0,2)",
+        "So Violet's back on the",
+        "ship? She's really ok?",
+        "position(yellow,above)",
+        "speak_active",
+
         "squeak(player)",
         "text(player,0,0,2)",
-        "What do you make of",
-        "all this, Professor?",
+        "She's fine! She helped",
+        "me find my way back!",
         "position(player,below)",
         "speak_active",
 
         "squeak(yellow)",
-        "text(yellow,0,0,4)",
-        "I'm guessing this dimension",
-        "has something to do with the",
-        "interference that caused",
-        "us to crash!",
+        "text(yellow,0,0,1)",
+        "Oh, phew! I was worried about her.",
+        "position(yellow,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(45)",
+
+        "squeak(yellow)",
+        "text(yellow,0,0,1)",
+        "Captain, I have a secret...",
         "position(yellow,above)",
         "speak_active",
 
-        "squeak(yellow)",
-        "text(yellow,0,0,2)",
-        "Maybe we'll find the",
-        "cause of it here?",
+        "squeak(cry)",
+        "changemood(yellow,1)",
+        "text(yellow,0,0,1)",
+        "I really like Violet!",
         "position(yellow,above)",
         "speak_active",
 
         "squeak(player)",
         "text(player,0,0,1)",
-        "Oh wow! Really?",
+        "Is that so?",
         "position(player,below)",
         "speak_active",
 
         "squeak(yellow)",
-        "text(yellow,0,0,4)",
-        "Well, it's just a guess.",
-        "I'll need to get back to",
-        "the ship before I can do",
-        "any real tests...",
+        "changemood(yellow,0)",
+        "text(yellow,0,0,2)",
+        "Please promise you",
+        "won't tell her!",
         "position(yellow,above)",
         "speak_active",
-
         "endtext",
 
         "endcutscene()",
@@ -2646,55 +3098,28 @@ bool scriptclass::load(const std::string& name)
 
         "squeak(yellow)",
         "text(yellow,0,0,1)",
-        "Ohh! What was that?",
+        "Hey again!",
         "position(yellow,above)",
         "speak_active",
 
         "squeak(player)",
         "text(player,0,0,1)",
-        "What was what?",
-        "position(player,above)",
-        "speak_active",
-
-        "squeak(yellow)",
-        "changeai(yellow,faceleft)", // changedir(yellow,0) doesn't work
-        "text(yellow,0,0,2)",
-        "That big... C thing!",
-        "I wonder what it does?",
-        "position(yellow,above)",
-        "speak_active",
-
-        "squeak(cry)",
-        "changemood(player,1)",
-        "text(player,0,0,2)",
-        "Em... I don't really know",
-        "how to answer that question...",
+        "Hey!",
         "position(player,above)",
         "speak_active",
 
         "squeak(player)",
-        "changemood(player,0)",
-        "text(player,0,0,3)",
-        "It's probably best not",
-        "to acknowledge that",
-        "it's there at all.",
+        "text(player,0,0,1)",
+        "Are you doing ok?",
         "position(player,above)",
         "speak_active",
 
         "squeak(yellow)",
-        "changeai(yellow,0)", // Make him face right again
-        "text(yellow,0,0,2)",
-        "Maybe we should take it back",
-        "to the ship to study it?",
+        "text(yellow,0,0,3)",
+        "I think so! I really",
+        "hope we can find a way",
+        "back to the ship...",
         "position(yellow,above)",
-        "speak_active",
-
-        "squeak(player)",
-        "text(player,0,0,3)",
-        "We really shouldn't think",
-        "about it too much... Let's",
-        "keep moving!",
-        "position(player,above)",
         "speak_active",
 
         "endtext",
@@ -2713,52 +3138,61 @@ bool scriptclass::load(const std::string& name)
         "face(yellow,player)",
 
         "squeak(yellow)",
-        "text(yellow,0,0,3)",
-        "You know, there's",
-        "something really odd",
-        "about this dimension...",
+        "text(yellow,0,0,1)",
+        "So, about Violet...",
         "position(yellow,above)",
         "speak_active",
 
         "squeak(player)",
         "text(player,0,0,1)",
-        "Yeah?",
+        "Um, yeah?",
         "position(player,above)",
         "speak_active",
 
         "squeak(yellow)",
-        "changeai(yellow,faceleft)", // changedir(yellow,0) doesn't work
-        "text(yellow,0,0,3)",
-        "We shouldn't really be able",
-        "to move between dimensions",
-        "with a regular teleporter...",
+        "text(yellow,0,0,1)",
+        "Do you have any advice?",
         "position(yellow,above)",
         "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Oh!",
+        "position(player,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(45)",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Hmm...",
+        "position(player,above)",
+        "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Um... you should... be yourself!",
+        "position(player,above)",
+        "speak_active",
+        "endtext",
+
+        "delay(15)",
 
         "squeak(yellow)",
-        "text(yellow,0,0,2)",
-        "Maybe this isn't a proper",
-        "dimension at all?",
+        "text(yellow,0,0,1)",
+        "Oh.",
         "position(yellow,above)",
         "speak_active",
+        "endtext",
+
+        "delay(75)",
 
         "squeak(yellow)",
-        "text(yellow,0,0,4)",
-        "Maybe it's some kind of",
-        "polar dimension? Something",
-        "artificially created for",
-        "some reason?",
+        "text(yellow,0,0,1)",
+        "Thanks Captain!",
         "position(yellow,above)",
         "speak_active",
-
-        "squeak(yellow)",
-        "changeai(yellow,0)", // Make him face right again
-        "text(yellow,0,0,2)",
-        "I can't wait to get back to the",
-        "ship. I have a lot of tests to run!",
-        "position(yellow,above)",
-        "speak_active",
-
         "endtext",
 
         "endcutscene()",
@@ -2774,21 +3208,36 @@ bool scriptclass::load(const std::string& name)
         "face(player,yellow)",
         "face(yellow,player)",
 
+        "squeak(player)",
+        "text(player,0,0,2)",
+        "So, do you think you'll",
+        "be able to fix the ship?",
+        "position(player,above)",
+        "speak_active",
+
         "squeak(yellow)",
-        "text(yellow,0,0,3)",
-        "I wonder if there's anything",
-        "else in this dimension",
-        "worth exploring?",
+        "text(yellow,0,0,2)",
+        "Depends on how bad it ",
+        "is... I think so, though!",
+        "position(yellow,above)",
+        "speak_active",
+
+        "squeak(yellow)",
+        "text(yellow,0,0,5)",
+        "It's not very hard, really. The",
+        "basic dimensional warping engine",
+        "design is pretty simple, and if we",
+        "can get that working we shouldn't",
+        "have any trouble getting home.",
         "position(yellow,above)",
         "speak_active",
 
         "squeak(player)",
-        "text(player,0,0,3)",
-        "Maybe... but we should probably",
-        "just focus on finding the rest",
-        "of the crew for now...",
+        "text(player,0,0,1)",
+        "Oh! Good!",
         "position(player,above)",
         "speak_active",
+
         "endtext",
 
         "endcutscene()",
@@ -2806,15 +3255,23 @@ bool scriptclass::load(const std::string& name)
 
         "squeak(yellow)",
         "text(yellow,0,0,1)",
-        "At last!",
+        "Finally! A teleporter!",
         "position(yellow,above)",
         "speak_active",
 
         "squeak(yellow)",
-        "text(yellow,0,0,1)",
-        "Let's go back to the ship!",
+        "text(yellow,0,0,2)",
+        "I was getting worried",
+        "we wouldn't find one...",
         "position(yellow,above)",
         "speak_active",
+
+        "squeak(player)",
+        "text(player,0,0,1)",
+        "Let's head back to the ship!",
+        "position(player,above)",
+        "speak_active",
+
         "endtext",
 
         "endcutscene()",
@@ -3108,6 +3565,49 @@ bool scriptclass::load(const std::string& name)
 
         "endcutscene()",
         "untilbars()",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "int2_purple") == 0)
+    {
+        static const char* lines[] = {
+        "ifskip(skipint2purple)",
+        "cutscene()",
+
+        "tofloor()",
+        "changeai(purple,followplayer)",
+        "untilbars()",
+
+        "squeak(purple)",
+        "text(purple,0,0,3)",
+        "Well, it only took 16 years to try,",
+        "but the Gravitron was nice!",
+        "Don't you agree?",
+        "position(purple,above)",
+        "speak_active",
+
+        "squeak(cry)",
+        "changemood(player,1)",
+        "text(player,0,0,1)",
+        "I feel dizzy...",
+        "position(player,above)",
+        "speak_active",
+
+        "endtext",
+
+        "changemood(player,0)",
+
+        "endcutscene()",
+        "untilbars()",
+        "companion(10)",
+        };
+        filllines(lines);
+    }
+    else if (SDL_strcmp(t, "skipint2purple") == 0)
+    {
+        static const char* lines[] = {
+        "squeak(yellow)",
+        "companion(10)",
         };
         filllines(lines);
     }
