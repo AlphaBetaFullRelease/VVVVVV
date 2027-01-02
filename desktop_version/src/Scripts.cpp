@@ -25,7 +25,7 @@ bool scriptclass::load(const std::string& name)
         "createcrewman(122,177,purple,0,faceleft)",
         "fadein()",
         "untilfade()",
-        "delay(90)",
+        "delay(300)",
 
         "flash(5)",
         "shake(20)",
